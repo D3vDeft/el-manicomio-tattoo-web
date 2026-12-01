@@ -159,26 +159,146 @@
     }
   },
   "self-care": {
-    "section-name": "Cuidados",
-    "title": "Cuidado y bienestar para tu piel",
-    "intro": "El cuidado posterior es clave para mantener un tatuaje o una perforación en perfecto estado. Te orientamos para que cuides bien tu piel y prolongues el resultado.",
-    "paragraph-1": "Cada proceso merece atención, desde la limpieza adecuada hasta la hidratación y las recomendaciones diarias que ayudan a cuidar la zona tratada.",
-    "paragraph-2": "En El Manicomio Tattoo entendemos que la salud de la piel y la permanencia del trabajo son igual de importantes que el diseño que eliges.",
-    "cta": "Pide asesoramiento",
-    "features": {
-      "one": {
-        "title": "Consejos prácticos",
-        "text": "Te damos pautas sencillas para cuidar la zona durante el proceso de cicatrización."
-      },
-      "two": {
-        "title": "Piel y detalle",
-        "text": "Cuidamos que la piel se mantenga en buenas condiciones para preservar el resultado final."
-      },
-      "three": {
-        "title": "Seguimiento claro",
-        "text": "Si tienes dudas, te orientamos con respuestas honestas y útiles para cada caso."
+    "page-title": "Cuidados de tatuajes y piercings",
+    "page-intro": "Encuentra aquí las indicaciones para cuidar tu tatuaje o piercing durante la cicatrización.",
+    "sections": {
+      "tattoos": "Tatuajes",
+      "piercings": "Piercings"
+    },
+    "section-name": "Guía de cuidados",
+    "title": "Cuidados post-tatuaje",
+    "intro": "Una buena rutina ayuda a que tu piel cicatrice y a que el tatuaje conserve su aspecto. Sigue estos pasos con suavidad y constancia.",
+    "materials": {
+      "title": "Material necesario",
+      "items": [
+        "Jabón de pH neutro, sin perfume ni colorantes.",
+        "Papel de cocina limpio para secar la zona.",
+        "Crema cicatrizante específica para tatuajes. Recomendamos Aquaphor de Eucerin."
+      ]
+    },
+    "steps": {
+      "title": "Protocolo de limpieza",
+      "items": {
+        "hands": {
+          "title": "Higiene de manos",
+          "text": "Lávate bien las manos con tu jabón habitual. Una vez limpias, no las seques: así evitas contaminarlas con una toalla que pueda tener bacterias."
+        },
+        "prepare": {
+          "title": "Prepara la zona",
+          "text": "Humedece el tatuaje con agua tibia, ni fría ni caliente. El agua caliente puede abrir el poro y arrastrar tinta."
+        },
+        "cleanse": {
+          "title": "Aplica el jabón",
+          "text": "Haz espuma con el jabón de pH neutro entre las manos y extiéndela sobre el tatuaje mojado. Masajea suavemente, sin presionar, para retirar restos de plasma, sangre y pomada."
+        },
+        "rinse": {
+          "title": "Aclara bien",
+          "text": "Aclara con abundante agua tibia hasta eliminar todo el jabón. Los restos pueden irritar la piel."
+        },
+        "dry": {
+          "title": "Seca a toques",
+          "text": "Usa papel de cocina limpio y da toques suaves. No frotes: podrías arrancar costras o dañar la piel en regeneración."
+        },
+        "moisturize": {
+          "title": "Hidrata",
+          "text": "Espera entre 20 segundos y 1 minuto para que la piel se seque al aire. Aplica una capa fina de crema con un ligero masaje; demasiada crema ahoga la piel y retrasa la cicatrización."
+        }
       }
-    }
+    },
+    "routine": {
+      "label": "Frecuencia y duración",
+      "title": "La constancia importa",
+      "note": "Repite este procedimiento cada día durante el periodo recomendado.",
+      "frequency": "veces al día",
+      "duration": "semanas"
+    },
+    "avoid": {
+      "title": "Qué debes evitar",
+      "items": {
+        "scratching": "No te rasques ni arranques costras o pieles: pueden quedar zonas sin pigmento o cicatrices. Si pica, da ligeros golpecitos sobre la zona.",
+        "water": "Evita piscinas, playa, saunas, jacuzzis y baños de inmersión. El cloro, la sal y el agua estancada favorecen infecciones y degradan el pigmento.",
+        "sun": "Evita la exposición solar prolongada. Los rayos UV desvanecen la tinta e irritan la piel. Cubre el tatuaje con ropa holgada y, una vez curado, usa protector solar.",
+        "chemicals": "No apliques productos químicos sobre la zona, como limpiadores domésticos, maquillaje o perfumes.",
+        "exercise": "Evita el ejercicio intenso los primeros días: el sudor, el roce y el movimiento pueden irritar la piel y alterar la cicatrización."
+      }
+    },
+    "contact": {
+      "title": "¿Cuándo consultar con tu tatuador?",
+      "text": "Si notas que el tatuaje supura o está excesivamente seco, habitualmente se debe a un exceso o una falta de crema. Consúltanos: envíanos una foto y te diremos qué medidas tomar."
+    },
+    "piercing": {
+      "title": "Cuidados post-piercing",
+      "intro": "Sigue esta rutina de limpieza para cuidar la zona y favorecer la cicatrización del piercing.",
+      "materials": {
+        "title": "Material necesario",
+        "items": [
+          "Gasas estériles.",
+          "Suero fisiológico o producto específico para piercing.",
+          "Jabón de pH neutro, sin perfume ni colorantes.",
+          "Papel de cocina limpio.",
+          "Hielo y una gasa para cubrirlo."
+        ]
+      },
+      "steps": {
+        "title": "Protocolo de limpieza",
+        "items": {
+          "soften": {
+            "title": "Ablanda la zona",
+            "text": "Moja una gasa con agua tibia y déjala sobre la zona durante 2 minutos. Así se reblandecen las costras y resulta más fácil retirarlas sin tirar de la piel."
+          },
+          "remove": {
+            "title": "Retira los restos",
+            "text": "Con la misma gasa, retira con suavidad los restos de sangre, linfa y otra suciedad que haya alrededor del piercing."
+          },
+          "cleanse": {
+            "title": "Aplica el jabón",
+            "text": "Haz espuma con el jabón de pH neutro entre las manos y aplícala sobre la zona sin frotar. Cuenta hasta 10 con la espuma puesta, sin quitar ni forzar la joya."
+          },
+          "rinse": {
+            "title": "Aclara bien",
+            "text": "Aclara con abundante agua para eliminar todo el jabón. Los restos de jabón irritan y pueden retrasar la cicatrización."
+          },
+          "dry": {
+            "title": "Seca a toquecitos",
+            "text": "Seca suavemente con papel de cocina de uso exclusivo para la zona. No frotes ni uses toallas de tela."
+          },
+          "saline": {
+            "title": "Aplica suero",
+            "text": "Moja una gasa nueva con suero fisiológico y déjala sobre la zona durante 2 minutos."
+          }
+        }
+      },
+      "routine": {
+        "title": "Frecuencia y duración",
+        "frequency-label": "Frecuencia",
+        "frequency": "2 o 3 veces al día",
+        "duration-label": "Duración",
+        "duration": "Mes y medio"
+      },
+      "review": {
+        "title": "Revisión",
+        "text": "Te recomendamos venir a la revisión de la 3.ª semana para comprobar cómo evoluciona la cicatrización."
+      },
+      "cold": {
+        "title": "Frío para la inflamación",
+        "text": "Aplica hielo cubierto con una gasa, sin presión, sobre la zona durante 5 minutos, 2 veces al día, durante los 3 primeros días. Nunca pongas el hielo directamente sobre la piel."
+      },
+      "avoid": {
+        "title": "Qué debes evitar",
+        "items": {
+          "towels": "No te seques con toallas de tela. Acumulan humedad y pueden tener hongos y bacterias; usa siempre papel de cocina limpio.",
+          "trauma": "Evita tirones, enganchones y golpes. Cualquier traumatismo irrita la zona y puede alargar la cicatrización.",
+          "clothing": "Evita la ropa ajustada que roce o presione el piercing.",
+          "exercise": "Evita el ejercicio que comprometa la zona; por ejemplo, los abdominales si tienes un piercing en el ombligo."
+        }
+      },
+      "contact": {
+        "title": "Cuándo consultarnos",
+        "text": "Si notas enrojecimiento que se extiende, calor, hinchazón excesiva, pus, mal olor o fiebre, no esperes: envíanos una foto y te diremos qué medidas tomar. Si tienes fiebre o los síntomas empeoran, acude a un médico.",
+        "cta": "Consultar por WhatsApp"
+      }
+    },
+    "cta": "Consultar por WhatsApp"
   },
   "contact": {
     "section-name": "Contacto",
@@ -187,15 +307,22 @@
     "location-heading": "Dónde estamos",
     "location-text": "Nuestro estudio se encuentra en el corazón de Chamberí, en Madrid. Es fácil acceder y contamos con un ambiente profesional y cálido para recibirte.",
     "location-address": "Calle de Gaztambide, 26, 28015 Madrid",
+    "map-title": "Mapa de El Manicomio Tattoo",
+    "metro-heading": "Cómo llegar en Metro",
+    "metro-note": "Distancias aproximadas a pie desde el estudio; pueden variar según la salida de la estación.",
+    "metro-distance": "Aprox. {distance} a pie",
     "hours-heading": "Horarios",
-    "hours-text": "Abierto de lunes a sábado, de 12:30 a 21:00.",
+    "hours-monday-label": "Lunes",
+    "hours-monday": "12:30–20:00",
+    "hours-week-label": "Martes a sábado",
+    "hours-week": "12:30–21:00",
     "methods-heading": "Formas de contacto",
     "method-whatsapp": "WhatsApp",
     "method-whatsapp-text": "Escribe y cuéntanos tu idea. Responderemos rápidamente para agendar tu cita.",
     "method-phone": "Teléfono",
     "method-phone-text": "Llama para hablar directamente con nuestro equipo y resolver dudas al momento.",
-    "method-visit": "Visita el estudio",
-    "method-visit-text": "Ven a vernos en persona y conoce nuestro espacio. Siempre estamos disponibles.",
+    "method-instagram": "Instagram",
+    "method-instagram-text": "Síguenos para ver nuestros trabajos, novedades y el día a día del estudio.",
     "cta": "Contacta ahora por WhatsApp",
     "closing": "No importa si es tu primer tatuaje, un piercing o una consulta de cuidado: aquí encontrarás atención honesta, profesional y adaptada a ti."
   },

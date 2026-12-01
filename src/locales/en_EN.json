@@ -159,26 +159,146 @@
     }
   },
   "self-care": {
-    "section-name": "Self Care",
-    "title": "Care and wellbeing for your skin",
-    "intro": "Aftercare is essential for keeping a tattoo or piercing in perfect condition. We guide you so you can care for your skin properly and preserve the final result.",
-    "paragraph-1": "Every process deserves attention, from proper cleaning to hydration and daily recommendations that help protect the treated area.",
-    "paragraph-2": "At El Manicomio Tattoo we understand that the health of your skin and the longevity of the work are just as important as the design you choose.",
-    "cta": "Ask for advice",
-    "features": {
-      "one": {
-        "title": "Practical advice",
-        "text": "We give you simple guidelines to care for the area during the healing process."
-      },
-      "two": {
-        "title": "Skin and detail",
-        "text": "We care for your skin so the final result remains clear and long-lasting."
-      },
-      "three": {
-        "title": "Clear guidance",
-        "text": "If you have doubts, we help with honest, practical answers for each case."
+    "page-title": "Tattoo and piercing aftercare",
+    "page-intro": "Find the guidance for caring for your tattoo or piercing as it heals.",
+    "sections": {
+      "tattoos": "Tattoos",
+      "piercings": "Piercings"
+    },
+    "section-name": "Aftercare guide",
+    "title": "Tattoo aftercare",
+    "intro": "A good routine helps your skin heal and your tattoo keep its appearance. Follow these steps gently and consistently.",
+    "materials": {
+      "title": "What you'll need",
+      "items": [
+        "pH-neutral soap without fragrance or dyes.",
+        "Clean kitchen paper to pat the area dry.",
+        "Tattoo-specific healing cream. We recommend Aquaphor by Eucerin."
+      ]
+    },
+    "steps": {
+      "title": "Cleaning routine",
+      "items": {
+        "hands": {
+          "title": "Wash your hands",
+          "text": "Wash your hands thoroughly with your usual soap. Once clean, don't dry them: this avoids contaminating them with a towel that may carry bacteria."
+        },
+        "prepare": {
+          "title": "Prepare the area",
+          "text": "Wet the tattoo with lukewarm water, neither cold nor hot. Hot water can open the pores and draw out ink."
+        },
+        "cleanse": {
+          "title": "Apply the soap",
+          "text": "Lather the pH-neutral soap between your hands and spread it over the wet tattoo. Massage gently without pressing to remove plasma, blood and ointment residue."
+        },
+        "rinse": {
+          "title": "Rinse thoroughly",
+          "text": "Rinse with plenty of lukewarm water until all the soap is gone. Soap residue can irritate the skin."
+        },
+        "dry": {
+          "title": "Pat dry",
+          "text": "Use clean kitchen paper and pat gently. Don't rub: you could pull off scabs or damage healing skin."
+        },
+        "moisturize": {
+          "title": "Moisturize",
+          "text": "Wait 20 seconds to 1 minute for the skin to air-dry. Apply a thin layer of cream with a gentle massage; too much cream smothers the skin and slows healing."
+        }
       }
-    }
+    },
+    "routine": {
+      "label": "Frequency and duration",
+      "title": "Consistency matters",
+      "note": "Repeat this routine every day for the recommended period.",
+      "frequency": "times a day",
+      "duration": "weeks"
+    },
+    "avoid": {
+      "title": "What to avoid",
+      "items": {
+        "scratching": "Don't scratch or pick at scabs or peeling skin: this can leave gaps in the pigment or cause scarring. If it itches, gently tap the area.",
+        "water": "Avoid swimming pools, the beach, saunas, hot tubs and soaking baths. Chlorine, salt and stagnant water can cause infection and degrade the pigment.",
+        "sun": "Avoid prolonged sun exposure. UV rays fade ink and can irritate the skin. Keep the tattoo covered with loose clothing and, once healed, use sunscreen.",
+        "chemicals": "Don't apply chemicals to the area, such as household cleaners, makeup or perfume.",
+        "exercise": "Avoid intense exercise for the first few days: sweat, friction and movement can irritate the skin and interfere with healing."
+      }
+    },
+    "contact": {
+      "title": "When should you contact your tattoo artist?",
+      "text": "If your tattoo is weeping or excessively dry, it's usually due to too much or too little cream. Get in touch: send us a photo and we'll advise you on what to do."
+    },
+    "piercing": {
+      "title": "Piercing aftercare",
+      "intro": "Follow this cleaning routine to care for the area and support your piercing's healing.",
+      "materials": {
+        "title": "What you'll need",
+        "items": [
+          "Sterile gauze.",
+          "Saline solution or a product made specifically for piercings.",
+          "pH-neutral soap without fragrance or dyes.",
+          "Clean kitchen paper.",
+          "Ice and gauze to wrap it in."
+        ]
+      },
+      "steps": {
+        "title": "Cleaning routine",
+        "items": {
+          "soften": {
+            "title": "Soften the area",
+            "text": "Wet a piece of gauze with lukewarm water and leave it on the area for 2 minutes. This softens scabs so they can be removed more easily without pulling the skin."
+          },
+          "remove": {
+            "title": "Remove residue",
+            "text": "With the same gauze, gently remove any blood, lymph fluid or other dirt around the piercing."
+          },
+          "cleanse": {
+            "title": "Apply the soap",
+            "text": "Lather the pH-neutral soap between your hands and apply it to the area without rubbing. Leave the lather on while you count to 10; don't remove or force the jewelry."
+          },
+          "rinse": {
+            "title": "Rinse thoroughly",
+            "text": "Rinse with plenty of water to remove all the soap. Soap residue can irritate the skin and delay healing."
+          },
+          "dry": {
+            "title": "Pat dry",
+            "text": "Gently pat dry with kitchen paper reserved exclusively for the area. Don't rub or use fabric towels."
+          },
+          "saline": {
+            "title": "Apply saline",
+            "text": "Wet a new piece of gauze with saline solution and leave it on the area for 2 minutes."
+          }
+        }
+      },
+      "routine": {
+        "title": "Frequency and duration",
+        "frequency-label": "Frequency",
+        "frequency": "2 or 3 times a day",
+        "duration-label": "Duration",
+        "duration": "Six weeks"
+      },
+      "review": {
+        "title": "Check-up",
+        "text": "We recommend coming in for a check-up in the 3rd week so we can see how healing is progressing."
+      },
+      "cold": {
+        "title": "Cold compress for swelling",
+        "text": "Apply ice wrapped in gauze to the area without pressure for 5 minutes, twice a day, during the first 3 days. Never put ice directly on the skin."
+      },
+      "avoid": {
+        "title": "What to avoid",
+        "items": {
+          "towels": "Don't dry the area with fabric towels. They retain moisture and may carry fungi and bacteria; always use clean kitchen paper.",
+          "trauma": "Avoid pulling, snagging or bumping the piercing. Any trauma can irritate the area and prolong healing.",
+          "clothing": "Avoid tight clothing that rubs or presses on the piercing.",
+          "exercise": "Avoid exercise that puts strain on the area, such as sit-ups with a navel piercing."
+        }
+      },
+      "contact": {
+        "title": "When to contact us",
+        "text": "If you notice spreading redness, heat, excessive swelling, pus, a bad smell or fever, don't wait: send us a photo and we'll advise you on what to do. If you have a fever or symptoms get worse, see a doctor.",
+        "cta": "Ask us on WhatsApp"
+      }
+    },
+    "cta": "Ask us on WhatsApp"
   },
   "contact": {
     "section-name": "Contact",
@@ -187,15 +307,22 @@
     "location-heading": "Where we are",
     "location-text": "Our studio is located in the heart of Chamberí, Madrid. Easy to access and with a professional and welcoming atmosphere.",
     "location-address": "Calle de Gaztambide, 26, 28015 Madrid",
+    "map-title": "Map to El Manicomio Tattoo",
+    "metro-heading": "Getting here by Metro",
+    "metro-note": "Approximate walking distances from the studio; routes may vary depending on the station exit.",
+    "metro-distance": "Approx. {distance} on foot",
     "hours-heading": "Hours",
-    "hours-text": "Open Monday to Saturday, from 12:30 pm to 9:00 pm.",
+    "hours-monday-label": "Monday",
+    "hours-monday": "12:30 pm–8:00 pm",
+    "hours-week-label": "Tuesday to Saturday",
+    "hours-week": "12:30 pm–9:00 pm",
     "methods-heading": "Ways to contact us",
     "method-whatsapp": "WhatsApp",
     "method-whatsapp-text": "Message us and tell us your idea. We'll respond quickly to schedule your appointment.",
     "method-phone": "Phone",
     "method-phone-text": "Call to speak directly with our team and get answers right away.",
-    "method-visit": "Visit the studio",
-    "method-visit-text": "Come see us in person and experience our space. We're always available.",
+    "method-instagram": "Instagram",
+    "method-instagram-text": "Follow us for our work, latest updates and a look at studio life.",
     "cta": "Contact us via WhatsApp",
     "closing": "Whether it's your first tattoo, a piercing or a care consultation: here you'll find honest, professional and personalized attention."
   },
