@@ -20,6 +20,7 @@
         </div>
 
         <CookieConsentComponent />
+        <WhatsAppComponent />
 
     </div>
 </template>
@@ -32,6 +33,7 @@ import routeMetadata from './seo/routeMetadata.json'
 import CookieConsentComponent from './components/CookieConsentComponent.vue'
 import FooterComponent from './components/FooterComponent.vue'
 import HeaderComponent from './components/HeaderComponent.vue'
+import WhatsAppComponent from './components/WhatsAppComponent.vue'
 
 const route = useRoute()
 const router = useRouter()
