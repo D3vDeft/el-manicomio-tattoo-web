@@ -45,11 +45,13 @@
 import { onMounted, ref } from 'vue'
 
 const consentStorageKey = 'manicomio-cookie-consent'
+const optionalConsentCookie = 'manicomio-optional-consent'
 const isVisible = ref(false)
 
 onMounted(() => {
     try {
         const preference = localStorage.getItem(consentStorageKey)
+        synchronizeOptionalCookie(preference)
         isVisible.value = preference !== 'accepted' && preference !== 'rejected'
     } catch (error) {
         console.error('No se pudo leer la preferencia de cookies.', error)
@@ -60,9 +62,19 @@ onMounted(() => {
 function saveConsent(preference: 'accepted' | 'rejected') {
     try {
         localStorage.setItem(consentStorageKey, preference)
+        synchronizeOptionalCookie(preference)
         isVisible.value = false
     } catch (error) {
         console.error('No se pudo guardar la preferencia de cookies.', error)
     }
+}
+
+function synchronizeOptionalCookie(preference: string | null) {
+    if (preference === 'accepted') {
+        document.cookie = `${optionalConsentCookie}=accepted; Path=/; Max-Age=31536000; SameSite=Lax`
+        return
+    }
+
+    document.cookie = `${optionalConsentCookie}=; Path=/; Max-Age=0; SameSite=Lax`
 }
 </script>
