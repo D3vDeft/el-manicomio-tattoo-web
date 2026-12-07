@@ -145,7 +145,7 @@
                             class="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-[#8c7853] opacity-70">
                         </div>
                     </RouterLink>
-                    <a :href="studioMapUrl"
+                    <a :href="businessMapUrl"
                         class="max-w-sm mx-auto my-2 md:my-10 bg-[#0d0d0d] border border-[#2a251f] rounded-none p-6 shadow-[0_0_15px_rgba(0,0,0,0.9)] relative overflow-hidden group">
                         <!-- Adorno de esquina superior izquierda -->
                         <div class="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-[#8c7853] opacity-70">
@@ -199,7 +199,7 @@
                         {{ $t('home.contact-init') }}
                     </a>
 
-                    <a :href="studioMapUrl"
+                    <a :href="businessMapUrl"
                         class="mt-10 inline-flex items-center justify-center gap-3 border border-white/60 px-7 py-6 text-lg font-medium uppercase tracking-[0.16em] transition-all duration-300 hover:border-white hover:bg-white hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:px-10 sm:py-7 sm:text-xl md:px-12 md:py-8 md:text-2xl">
                         <MapPin :size="24" :stroke-width="1.5"
                             class="transition-transform duration-300 group-hover:scale-110" />
@@ -215,5 +215,5 @@
 import { MapPin } from '@lucide/vue'
 import { getPlaceMapUrl } from '@/composables/useMapLinks'
 
-const studioMapUrl = getPlaceMapUrl('Calle de Gaztambide 26, 28015 Madrid')
+const businessMapUrl = getPlaceMapUrl('El Manicomio Tattoo & Piercing Madrid');
 </script>
