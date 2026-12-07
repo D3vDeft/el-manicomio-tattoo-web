@@ -2,7 +2,7 @@
     <div class="relative flex flex-col min-h-screen">
 
         <!-- Fondo -->
-        <div class="absolute inset-0 bg-[url('../assets/background.jpg')] bg-cover">
+        <div class="absolute inset-0 bg-[url('../assets/background.webp')] bg-cover">
         </div>
         <div class="absolute inset-0 bg-black/40"></div>
 
@@ -123,7 +123,7 @@ function updateSeo() {
     const isNotFound = route.name === 'not-found'
     const pageMetadata =
         routeMetadata[route.path as keyof typeof routeMetadata]?.[
-            locale.value === 'en_EN' ? 'en_EN' : 'es_ES'
+        locale.value === 'en_EN' ? 'en_EN' : 'es_ES'
         ]
     const seoMeta = {
         title: isNotFound
