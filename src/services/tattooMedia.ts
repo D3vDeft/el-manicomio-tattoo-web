@@ -12,7 +12,7 @@ export interface TattooVideo {
 
 export type TattooMedia = TattooImage | TattooVideo;
 
-const imageModules = import.meta.glob<string>('/src/assets/tattoos-images/*.jpeg', {
+const imageModules = import.meta.glob<string>('/src/assets/tattoos-images/*.{jpeg,jpg,webp}', {
   eager: true,
   import: 'default',
   query: '?url',
@@ -27,9 +27,7 @@ const videoModules = import.meta.glob<string>('/src/assets/tattoos-images/*.mov'
 const mediaModules = [...Object.entries(imageModules), ...Object.entries(videoModules)];
 
 export const tattooMedia: TattooMedia[] = mediaModules
-  .sort(([firstPath], [secondPath]) =>
-    firstPath.localeCompare(secondPath, 'en', { numeric: true }),
-  )
+  .sort(([firstPath], [secondPath]) => firstPath.localeCompare(secondPath, 'en', { numeric: true }))
   .map(([path, src]): TattooMedia => ({
     type: path.toLowerCase().endsWith('.mov') ? 'video' : 'image',
     src,
