@@ -35,6 +35,17 @@
                             TikTok
                         </span>
                     </a>
+
+                    <a :href="`https://wa.me/34674444826?text=${encodeURIComponent($t('whatsapp-message.text'))}`"
+                        target="_blank" rel="noopener noreferrer"
+                        class="group inline-flex items-center gap-3 border border-white/20 px-9 py-5 text-white/80 hover:text-white hover:border-white/50 transition-all duration-300"
+                        aria-label="WhatsApp de El Manicomio Tattoo">
+                        <MessageCircle :size="20" :stroke-width="1.5"
+                            class="transition-transform duration-300 group-hover:scale-110" />
+                        <span class="text-sm uppercase tracking-[0.2em]">
+                            WhatsApp
+                        </span>
+                    </a>
                 </div>
             </div>
 
@@ -55,8 +66,7 @@
                         :aria-hidden="group === 2 ? 'true' : undefined">
                         <button v-for="(image, index) in images" :key="`${group}-${image.src}`" type="button"
                             class="shrink-0 cursor-zoom-in select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
-                            :aria-label="`Ampliar imagen ${index + 1}`"
-                            @click="handleImageClick(index, $event)"
+                            :aria-label="`Ampliar imagen ${index + 1}`" @click="handleImageClick(index, $event)"
                             @dragstart.prevent>
                             <img :src="image.src" :alt="image.alt"
                                 class="w-62.5 md:w-75 lg:w-85 h-105 md:h-120 object-cover" loading="eager" />
@@ -72,7 +82,7 @@
 import { onUnmounted, ref, watch } from 'vue'
 import { storeToRefs } from 'pinia'
 import { usePortfolioStore } from '@/stores/portfolio'
-import { Camera, Music2 } from '@lucide/vue'
+import { Camera, Music2, MessageCircle } from '@lucide/vue'
 
 const portfolioStore = usePortfolioStore()
 

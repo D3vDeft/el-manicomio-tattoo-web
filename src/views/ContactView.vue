@@ -10,12 +10,8 @@
                     <section>
                         <h2 class="mb-4 text-3xl text-white md:text-4xl">{{ $t('contact.location-heading') }}</h2>
                         <p class="mb-5 leading-7 text-white/75">{{ $t('contact.location-text') }}</p>
-                        <a
-                            href="https://www.google.com/maps/dir/?api=1&destination=Calle+de+Gaztambide+26%2C+28015+Madrid&travelmode=walking"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="text-xl font-semibold text-white underline decoration-[#8c7853] underline-offset-4 transition-colors hover:text-[#c8b58c] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c8b58c]"
-                        >
+                        <a :href="studioDirectionsUrl" target="_blank" rel="noopener noreferrer"
+                            class="text-xl font-semibold text-white underline decoration-[#8c7853] underline-offset-4 transition-colors hover:text-[#c8b58c] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c8b58c]">
                             {{ $t('contact.location-address') }}
                         </a>
                     </section>
@@ -24,14 +20,9 @@
                         <h3 class="mb-2 text-2xl text-white">{{ $t('contact.metro-heading') }}</h3>
                         <p class="mb-4 text-sm leading-6 text-white/60">{{ $t('contact.metro-note') }}</p>
                         <div class="grid gap-4">
-                            <a
-                                v-for="station in nearbyMetroStations"
-                                :key="station.name"
-                                :href="station.href"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="contact-card contact-card--link block p-5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c8b58c]"
-                            >
+                            <a v-for="station in nearbyMetroStations" :key="station.name" :href="station.href"
+                                target="_blank" rel="noopener noreferrer"
+                                class="contact-card contact-card--link block p-5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c8b58c]">
                                 <div class="relative z-10 flex items-center justify-between gap-4">
                                     <h4 class="text-xl font-semibold text-[#e5e5e5]">{{ station.name }}</h4>
                                     <span class="shrink-0 text-sm text-white/70">
@@ -43,20 +34,12 @@
                     </section>
                 </div>
 
-                <a
-                    href="https://www.google.com/maps/dir/?api=1&destination=Calle+de+Gaztambide+26%2C+28015+Madrid&travelmode=walking"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                <a :href="studioDirectionsUrl" target="_blank" rel="noopener noreferrer"
                     class="contact-map focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c8b58c]"
-                    :aria-label="$t('contact.map-title')"
-                >
-                    <iframe
-                        src="https://www.google.com/maps?q=Calle%20de%20Gaztambide%2026%2C%20Madrid&output=embed"
-                        :title="$t('contact.map-title')"
-                        class="h-full min-h-80 w-full border-0 pointer-events-none"
-                        loading="lazy"
-                        referrerpolicy="strict-origin-when-cross-origin"
-                    ></iframe>
+                    :aria-label="$t('contact.map-title')">
+                    <iframe src="https://www.google.com/maps?q=Calle%20de%20Gaztambide%2026%2C%20Madrid&output=embed"
+                        :title="$t('contact.map-title')" class="h-full min-h-80 w-full border-0 pointer-events-none"
+                        loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                 </a>
             </div>
 
@@ -65,13 +48,15 @@
                 <div class="grid gap-6 sm:grid-cols-2">
                     <div class="contact-card p-6">
                         <div class="relative z-10">
-                            <h3 class="mb-3 text-2xl font-semibold text-[#e5e5e5]">{{ $t('contact.hours-monday-label') }}</h3>
+                            <h3 class="mb-3 text-2xl font-semibold text-[#e5e5e5]">{{ $t('contact.hours-monday-label')
+                            }}</h3>
                             <p class="text-lg leading-7 text-white/75">{{ $t('contact.hours-monday') }}</p>
                         </div>
                     </div>
                     <div class="contact-card p-6">
                         <div class="relative z-10">
-                            <h3 class="mb-3 text-2xl font-semibold text-[#e5e5e5]">{{ $t('contact.hours-week-label') }}</h3>
+                            <h3 class="mb-3 text-2xl font-semibold text-[#e5e5e5]">{{ $t('contact.hours-week-label') }}
+                            </h3>
                             <p class="text-lg leading-7 text-white/75">{{ $t('contact.hours-week') }}</p>
                         </div>
                     </div>
@@ -81,12 +66,9 @@
             <section class="mb-16">
                 <h2 class="mb-8 text-3xl text-white md:text-4xl">{{ $t('contact.methods-heading') }}</h2>
                 <div class="grid gap-6 md:grid-cols-3">
-                    <a
-                        :href="`https://wa.me/34674444826?text=${encodeURIComponent($t('whatsapp-message.text'))}`"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="contact-card contact-card--link block p-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c8b58c]"
-                    >
+                    <a :href="`https://wa.me/34674444826?text=${encodeURIComponent($t('whatsapp-message.text'))}`"
+                        target="_blank" rel="noopener noreferrer"
+                        class="contact-card contact-card--link block p-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c8b58c]">
                         <div class="relative z-10 space-y-3">
                             <h3 class="text-2xl font-semibold text-[#e5e5e5]">{{ $t('contact.method-whatsapp') }}</h3>
                             <div class="flex items-center justify-center opacity-40" aria-hidden="true">
@@ -94,14 +76,13 @@
                                 <span class="px-2 text-xs text-[#8c7853]">◆</span>
                                 <div class="h-px w-full bg-[#8c7853]"></div>
                             </div>
-                            <p class="text-lg leading-relaxed text-white/75">{{ $t('contact.method-whatsapp-text') }}</p>
+                            <p class="text-lg leading-relaxed text-white/75">{{ $t('contact.method-whatsapp-text') }}
+                            </p>
                         </div>
                     </a>
 
-                    <a
-                        href="tel:+34674444826"
-                        class="contact-card contact-card--link block p-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c8b58c]"
-                    >
+                    <a href="tel:+34674444826"
+                        class="contact-card contact-card--link block p-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c8b58c]">
                         <div class="relative z-10 space-y-3">
                             <h3 class="text-2xl font-semibold text-[#e5e5e5]">{{ $t('contact.method-phone') }}</h3>
                             <div class="flex items-center justify-center opacity-40" aria-hidden="true">
@@ -113,12 +94,8 @@
                         </div>
                     </a>
 
-                    <a
-                        href="https://www.instagram.com/elmanicomiotattoo/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="contact-card contact-card--link block p-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c8b58c]"
-                    >
+                    <a href="https://www.instagram.com/elmanicomiotattoo/" target="_blank" rel="noopener noreferrer"
+                        class="contact-card contact-card--link block p-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c8b58c]">
                         <div class="relative z-10 space-y-3">
                             <h3 class="text-2xl font-semibold text-[#e5e5e5]">{{ $t('contact.method-instagram') }}</h3>
                             <div class="flex items-center justify-center opacity-40" aria-hidden="true">
@@ -126,19 +103,17 @@
                                 <span class="px-2 text-xs text-[#8c7853]">◆</span>
                                 <div class="h-px w-full bg-[#8c7853]"></div>
                             </div>
-                            <p class="text-lg leading-relaxed text-white/75">{{ $t('contact.method-instagram-text') }}</p>
+                            <p class="text-lg leading-relaxed text-white/75">{{ $t('contact.method-instagram-text') }}
+                            </p>
                         </div>
                     </a>
                 </div>
             </section>
 
             <div class="text-center">
-                <a
-                    :href="`https://wa.me/34674444826?text=${encodeURIComponent($t('whatsapp-message.text'))}`"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="mb-10 inline-flex border border-white/50 px-7 py-3 text-base uppercase tracking-[0.2em] transition-all duration-300 hover:bg-white hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
-                >
+                <a :href="`https://wa.me/34674444826?text=${encodeURIComponent($t('whatsapp-message.text'))}`"
+                    target="_blank" rel="noopener noreferrer"
+                    class="mb-10 inline-flex border border-white/50 px-7 py-3 text-base uppercase tracking-[0.2em] transition-all duration-300 hover:bg-white hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
                     {{ $t('contact.cta') }}
                 </a>
                 <p class="mx-auto max-w-3xl text-lg leading-8 text-white/70">{{ $t('contact.closing') }}</p>
@@ -148,23 +123,28 @@
 </template>
 
 <script setup lang="ts">
+import { getDirectionsMapUrl, getStudioDirectionsUrl } from '@/composables/useMapLinks';
+
+const studioDirectionsUrl = getStudioDirectionsUrl();
+const studioAddress = 'Calle de Gaztambide 26, 28015 Madrid';
 const nearbyMetroStations = [
     {
         name: 'Argüelles',
         distance: '425 m',
-        href: 'https://www.google.com/maps/dir/?api=1&origin=Calle+de+Gaztambide+26+Madrid&destination=Metro+Arguelles+Madrid&travelmode=walking',
+        href: getDirectionsMapUrl('Estación de Metro Argüelles, Madrid', studioAddress)
     },
     {
         name: 'Moncloa',
-        distance: '450 m',
-        href: 'https://www.google.com/maps/dir/?api=1&origin=Calle+de+Gaztambide+26+Madrid&destination=Metro+Moncloa+Madrid&travelmode=walking',
+        distance: '350 m',
+        href: getDirectionsMapUrl('Estación de Metro Moncloa, Madrid', studioAddress),
     },
     {
         name: 'Islas Filipinas',
-        distance: '700 m',
-        href: 'https://www.google.com/maps/dir/?api=1&origin=Calle+de+Gaztambide+26+Madrid&destination=Metro+Islas+Filipinas+Madrid&travelmode=walking',
+        distance: '650 m',
+        href: getDirectionsMapUrl('Estación de Metro Islas Filipinas, Madrid', studioAddress)
     },
 ];
+
 </script>
 
 <style scoped>
@@ -239,6 +219,7 @@ const nearbyMetroStations = [
 }
 
 @media (prefers-reduced-motion: reduce) {
+
     .contact-card--link::before,
     .contact-card--link::after {
         transition: none;

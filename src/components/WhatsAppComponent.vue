@@ -1,6 +1,6 @@
 <template>
     <div class="whatsapp-float">
-        <a href="https://wa.me/34674444826?text=Hola%20quiero%20agendar%20una%20cita" target="_blank"
+        <a :href="`https://wa.me/34674444826?text=${encodeURIComponent($t('whatsapp-message.text'))}`" target="_blank"
             rel="noopener noreferrer" aria-label="Contactar por WhatsApp para agendar una cita"
             title="Agendar una cita por WhatsApp" class="group flex items-center justify-center w-14 h-14
                    text-white bg-green-500 rounded-full
@@ -9,15 +9,12 @@
                    active:scale-95
                    focus:outline-none focus-visible:ring-4 focus-visible:ring-green-300/50
                    transition-all duration-300 ease-out">
-            <MessageCirclePlus :size="28" :stroke-width="2"
-                class="transition-transform duration-300 group-hover:rotate-6" />
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="" aria-hidden="true"
+                class="size-8 object-contain" />
         </a>
     </div>
 </template>
 
-<script setup lang="ts">
-import { MessageCirclePlus } from '@lucide/vue'
-</script>
 
 <style scoped>
 .whatsapp-float {

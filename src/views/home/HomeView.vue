@@ -15,14 +15,14 @@
         <!-- DIVISORIA -->
         <DivLineComponent />
 
-        <!-- RESEÑAS -->
-        <HomeReviewsComponent />
+        <!-- UBICACIÓN -->
+        <HomeLocationComponent />
 
         <!-- DIVISORIA -->
         <DivLineComponent />
 
-        <!-- UBICACIÓN -->
-        <HomeLocationComponent />
+        <!-- RESEÑAS -->
+        <HomeReviewsComponent />
 
         <!-- VISOR DE IMÁGENES -->
         <HomeImageViewerComponent />

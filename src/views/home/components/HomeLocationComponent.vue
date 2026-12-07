@@ -20,8 +20,7 @@
                         <p class="text-white/60">Chamberí · 28015 Madrid</p>
                     </div>
 
-                    <a href="https://www.google.com/maps/search/?api=1&query=Calle+de+Gaztambide+26+Madrid"
-                        target="_blank" rel="noopener noreferrer"
+                    <a :href="studioMapUrl" target="_blank" rel="noopener noreferrer"
                         class="inline-flex border border-white/50 hover:bg-white hover:text-black px-7 py-3 uppercase tracking-[0.2em] text-xl transition-all duration-300">
                         {{ $t('home.location.button') }}
                     </a>
@@ -35,8 +34,8 @@
 
                     <div class="absolute top-0 right-0 w-4 h-4 border-t-2 border-r-2 border-[#8c7853] opacity-70"></div>
 
-                    <a href="https://www.google.com/maps/search/?api=1&query=Calle+de+Gaztambide+26+Madrid"
-                        target="_blank" rel="noopener noreferrer" class="block overflow-hidden shadow-2xl">
+                    <a :href="studioMapUrl" target="_blank" rel="noopener noreferrer"
+                        class="block overflow-hidden shadow-2xl">
                         <iframe
                             src="https://www.google.com/maps?q=Calle%20de%20Gaztambide%2026%2C%20Madrid&output=embed"
                             title="Mapa de El Manicomio Tattoo" class="w-full h-100 border-0 pointer-events-none"
@@ -58,5 +57,7 @@
 </template>
 
 <script setup lang="ts">
+import { getStudioMapUrl } from '@/composables/useMapLinks'
 
+const studioMapUrl = getStudioMapUrl()
 </script>
