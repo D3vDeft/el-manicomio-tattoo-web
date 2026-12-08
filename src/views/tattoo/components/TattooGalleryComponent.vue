@@ -1,57 +1,27 @@
 <template>
-  <section
-    class="gallery-wall relative py-16 sm:py-20 md:py-28"
-    aria-labelledby="tattoo-gallery-title"
-  >
+  <section class="gallery-wall relative py-16 sm:py-20 md:py-28" aria-labelledby="tattoo-gallery-title">
     <div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6">
-      <p
-        class="mb-3 text-xs uppercase tracking-[0.3em] text-[#c8b58c] sm:text-sm sm:tracking-[0.35em]"
-      >
+      <p class="mb-3 text-xs uppercase tracking-[0.3em] text-[#c8b58c] sm:text-sm sm:tracking-[0.35em]">
         {{ $t('home.portfolio.section-name') }}
       </p>
-      <h2
-        id="tattoo-gallery-title"
-        class="font-display text-5xl text-white sm:text-6xl md:text-7xl"
-      >
+      <h2 id="tattoo-gallery-title" class="font-display text-5xl text-white sm:text-6xl md:text-7xl">
         {{ $t('tattoos.gallery.title') }}
       </h2>
       <p class="mt-4 max-w-xl text-base leading-7 text-white/75 sm:text-lg md:text-xl">
         {{ $t('tattoos.gallery.description') }}
       </p>
 
-      <div
-        v-if="media.length"
-        class="mt-8 grid grid-cols-2 gap-3 sm:mt-12 sm:grid-cols-3 sm:gap-5 xl:grid-cols-4"
-      >
-        <button
-          v-for="(item, index) in media"
-          :key="item.src"
-          type="button"
+      <div v-if="media.length" class="mt-8 grid grid-cols-2 gap-3 sm:mt-12 sm:grid-cols-3 sm:gap-5 xl:grid-cols-4">
+        <button v-for="(item, index) in media" :key="item.src" type="button"
           class="gallery-item group relative block aspect-[4/5] w-full overflow-hidden rounded-md bg-white/5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c8b58c] focus-visible:ring-offset-2 focus-visible:ring-offset-[#171310]"
-          :aria-label="$t('tattoos.gallery.open-media', { number: index + 1 })"
-          @click="openImage(index)"
-        >
-          <img
-            v-if="item.type === 'image'"
-            :src="item.src"
-            :alt="item.alt || $t('tattoos.gallery.image-alt')"
-            class="gallery-image"
-            loading="lazy"
-          />
-          <video
-            v-else
-            :src="item.src"
-            :aria-label="item.alt || $t('tattoos.gallery.video-alt')"
-            class="gallery-image"
-            muted
-            playsinline
-            preload="metadata"
-          />
-          <span
-            v-if="item.type === 'video'"
+          :aria-label="$t('tattoos.gallery.open-media', { number: index + 1 })" @click="openImage(index)">
+          <img v-if="item.type === 'image'" :src="item.src" :alt="item.alt || $t('tattoos.gallery.image-alt')"
+            class="gallery-image" loading="eager" />
+          <video v-else :src="item.src" :aria-label="item.alt || $t('tattoos.gallery.video-alt')" class="gallery-image"
+            muted playsinline preload="metadata" />
+          <span v-if="item.type === 'video'"
             class="pointer-events-none absolute bottom-4 right-4 z-10 flex items-center justify-center rounded-full bg-black/65 p-3 text-white shadow-lg"
-            aria-hidden="true"
-          >
+            aria-hidden="true">
             <Play :size="20" :stroke-width="1.5" />
           </span>
         </button>
@@ -62,68 +32,32 @@
     </div>
 
     <Teleport to="body">
-      <div
-        v-if="selectedIndex !== null && selectedImage"
+      <div v-if="selectedIndex !== null && selectedImage"
         class="fixed inset-0 z-9999 flex items-center justify-center bg-black/95 p-5 md:p-14"
-        :class="{ 'viewer--closing': isClosing }"
-        role="dialog"
-        aria-modal="true"
-        :aria-label="$t('tattoos.gallery.viewer-label')"
-        @click.self="closeImage"
-      >
-        <button
-          type="button"
-          class="viewer-button absolute right-5 top-5 z-10 text-3xl"
-          :aria-label="$t('tattoos.gallery.close')"
-          @click="closeWithAnimation"
-        >
+        :class="{ 'viewer--closing': isClosing }" role="dialog" aria-modal="true"
+        :aria-label="$t('tattoos.gallery.viewer-label')" @click.self="closeImage">
+        <button type="button" class="viewer-button absolute right-5 top-5 z-10 text-3xl"
+          :aria-label="$t('tattoos.gallery.close')" @click="closeWithAnimation">
           &times;
         </button>
-        <button
-          type="button"
-          class="viewer-button absolute left-3 top-1/2 z-10 -translate-y-1/2 md:left-6"
-          :aria-label="$t('tattoos.gallery.previous')"
-          @click="navigate(-1)"
-        >
+        <button type="button" class="viewer-button absolute left-3 top-1/2 z-10 -translate-y-1/2 md:left-6"
+          :aria-label="$t('tattoos.gallery.previous')" @click="navigate(-1)">
           &#10094;
         </button>
-        <div
-          class="viewer-media"
-          :class="{ 'viewer-media--image': selectedImage.type === 'image' }"
-          :style="selectedImage.type === 'image' ? imageStyle : undefined"
-          @touchstart.passive="handleTouchStart"
-          @touchmove="handleTouchMove"
-          @touchend="handleTouchEnd"
-          @touchcancel="handleTouchCancel"
-        >
+        <div class="viewer-media" :class="{ 'viewer-media--image': selectedImage.type === 'image' }"
+          :style="selectedImage.type === 'image' ? imageStyle : undefined" @touchstart.passive="handleTouchStart"
+          @touchmove="handleTouchMove" @touchend="handleTouchEnd" @touchcancel="handleTouchCancel">
           <Transition :name="transitionName" mode="out-in">
-            <img
-              v-if="selectedImage.type === 'image'"
-              :key="selectedImage.src"
-              :src="selectedImage.src"
-              :alt="selectedImage.alt || $t('tattoos.gallery.image-alt')"
-              class="viewer-media-content"
-            />
-            <video
-              v-else
-              :key="selectedImage.src"
-              class="viewer-media-content"
-              controls
-              muted
-              playsinline
-              preload="metadata"
-              :aria-label="selectedImage.alt || $t('tattoos.gallery.video-alt')"
-            >
+            <img v-if="selectedImage.type === 'image'" :key="selectedImage.src" :src="selectedImage.src"
+              :alt="selectedImage.alt || $t('tattoos.gallery.image-alt')" class="viewer-media-content" />
+            <video v-else :key="selectedImage.src" class="viewer-media-content" controls muted playsinline
+              preload="metadata" :aria-label="selectedImage.alt || $t('tattoos.gallery.video-alt')">
               <source :src="selectedImage.src" type="video/quicktime" />
             </video>
           </Transition>
         </div>
-        <button
-          type="button"
-          class="viewer-button absolute right-3 top-1/2 z-10 -translate-y-1/2 md:right-6"
-          :aria-label="$t('tattoos.gallery.next')"
-          @click="navigate(1)"
-        >
+        <button type="button" class="viewer-button absolute right-3 top-1/2 z-10 -translate-y-1/2 md:right-6"
+          :aria-label="$t('tattoos.gallery.next')" @click="navigate(1)">
           &#10095;
         </button>
       </div>
@@ -308,6 +242,7 @@ onUnmounted(() => {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .viewer-slide-next-enter-active,
   .viewer-slide-next-leave-active,
   .viewer-slide-previous-enter-active,
@@ -330,6 +265,7 @@ onUnmounted(() => {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .gallery-item,
   .gallery-image {
     transition: none;

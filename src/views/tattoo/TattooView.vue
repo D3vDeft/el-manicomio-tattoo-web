@@ -6,11 +6,13 @@
             <p class="max-w-4xl text-lg md:text-xl leading-8 text-white/80 mb-10">{{ $t('tattoos.intro') }}</p>
 
             <div class="mt-12 mb-10 grid max-w-6xl gap-6 text-left md:grid-cols-3 mx-auto">
-                <article class="my-auto bg-[#0d0d0d] border border-[#2a251f] rounded-none p-6 shadow-[0_0_15px_rgba(0,0,0,0.9)] relative overflow-hidden group">
+                <article
+                    class="my-auto bg-[#0d0d0d] border border-[#2a251f] rounded-none p-6 shadow-[0_0_15px_rgba(0,0,0,0.9)] relative overflow-hidden group">
                     <div class="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-[#8c7853] opacity-70"></div>
                     <div class="absolute top-0 right-0 w-4 h-4 border-t-2 border-r-2 border-[#8c7853] opacity-70"></div>
                     <div class="space-y-3">
-                        <h2 class="text-4xl font-display text-[#e5e5e5] tracking-wide leading-tight font-bold text-center">
+                        <h2
+                            class="text-4xl font-display text-[#e5e5e5] tracking-wide leading-tight font-bold text-center">
                             {{ $t('tattoos.features.one.title') }}
                         </h2>
                         <div class="flex items-center justify-center my-2 opacity-40">
@@ -22,14 +24,18 @@
                             {{ $t('tattoos.features.one.text') }}
                         </p>
                     </div>
-                    <div class="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-[#8c7853] opacity-70"></div>
-                    <div class="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-[#8c7853] opacity-70"></div>
+                    <div class="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-[#8c7853] opacity-70">
+                    </div>
+                    <div class="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-[#8c7853] opacity-70">
+                    </div>
                 </article>
-                <article class="my-2 bg-[#0d0d0d] border border-[#2a251f] rounded-none p-6 shadow-[0_0_15px_rgba(0,0,0,0.9)] relative overflow-hidden group md:my-10">
+                <article
+                    class="my-2 bg-[#0d0d0d] border border-[#2a251f] rounded-none p-6 shadow-[0_0_15px_rgba(0,0,0,0.9)] relative overflow-hidden group md:my-10">
                     <div class="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-[#8c7853] opacity-70"></div>
                     <div class="absolute top-0 right-0 w-4 h-4 border-t-2 border-r-2 border-[#8c7853] opacity-70"></div>
                     <div class="space-y-3">
-                        <h2 class="text-4xl font-display text-[#e5e5e5] tracking-wide leading-tight font-bold text-center">
+                        <h2
+                            class="text-4xl font-display text-[#e5e5e5] tracking-wide leading-tight font-bold text-center">
                             {{ $t('tattoos.features.two.title') }}
                         </h2>
                         <div class="flex items-center justify-center my-2 opacity-40">
@@ -41,14 +47,18 @@
                             {{ $t('tattoos.features.two.text') }}
                         </p>
                     </div>
-                    <div class="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-[#8c7853] opacity-70"></div>
-                    <div class="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-[#8c7853] opacity-70"></div>
+                    <div class="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-[#8c7853] opacity-70">
+                    </div>
+                    <div class="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-[#8c7853] opacity-70">
+                    </div>
                 </article>
-                <article class="my-2 bg-[#0d0d0d] border border-[#2a251f] rounded-none p-6 shadow-[0_0_15px_rgba(0,0,0,0.9)] relative overflow-hidden group md:my-10">
+                <article
+                    class="my-2 bg-[#0d0d0d] border border-[#2a251f] rounded-none p-6 shadow-[0_0_15px_rgba(0,0,0,0.9)] relative overflow-hidden group md:my-10">
                     <div class="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-[#8c7853] opacity-70"></div>
                     <div class="absolute top-0 right-0 w-4 h-4 border-t-2 border-r-2 border-[#8c7853] opacity-70"></div>
                     <div class="space-y-3">
-                        <h2 class="text-4xl font-display text-[#e5e5e5] tracking-wide leading-tight font-bold text-center">
+                        <h2
+                            class="text-4xl font-display text-[#e5e5e5] tracking-wide leading-tight font-bold text-center">
                             {{ $t('tattoos.features.three.title') }}
                         </h2>
                         <div class="flex items-center justify-center my-2 opacity-40">
@@ -60,8 +70,10 @@
                             {{ $t('tattoos.features.three.text') }}
                         </p>
                     </div>
-                    <div class="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-[#8c7853] opacity-70"></div>
-                    <div class="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-[#8c7853] opacity-70"></div>
+                    <div class="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-[#8c7853] opacity-70">
+                    </div>
+                    <div class="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-[#8c7853] opacity-70">
+                    </div>
                 </article>
             </div>
 
