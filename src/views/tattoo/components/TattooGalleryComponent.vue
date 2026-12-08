@@ -217,8 +217,8 @@ onUnmounted(() => {
 .viewer-slide-previous-enter-active,
 .viewer-slide-previous-leave-active {
   transition:
-    opacity 240ms ease,
-    transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+    opacity 60ms ease,
+    transform 120ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .viewer-slide-next-enter-from {
